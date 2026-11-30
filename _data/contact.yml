@@ -3,10 +3,9 @@
 - type: github
   icon: "fab fa-github"
 
-# 이메일을 공개하려면 _config.yml의 social.email을 채우고 아래 주석을 해제하세요.
-# - type: email
-#   icon: "fas fa-envelope"
-#   noblank: true # open link in current tab
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true # open link in current tab
 
 - type: rss
   icon: "fas fa-rss"
