@@ -225,7 +225,6 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
-  - templates
 
 jekyll-archives:
   enabled: [categories, tags]
