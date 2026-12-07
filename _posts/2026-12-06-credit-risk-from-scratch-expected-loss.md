@@ -7,6 +7,7 @@ tags: [devlog, risk-modeling, 기대손실, EDA]
 
 > 개인 신용대출의 부도 확률(PD) 모형을 수식부터 직접 구현하는 **신용리스크 모델링 프로젝트**를 진행하고 있습니다. 데이터는 Kaggle의 Home Credit – Credit Risk Model Stability를 씁니다.
 > 오늘은 기대손실(EL)을 손으로 계산하고, 대출 데이터를 처음 열어 전체 부도율과 주차별 신청 건수를 확인했습니다. 부도 확률이 낮은 사람이 더 큰 손실을 낼 수 있다는 것과, 2020년 4월 전후로 신청 건수가 평소의 10분의 1로 줄어든 구간을 찾았습니다.
+> 오늘 노트북: [01_target_time.ipynb](https://github.com/suvinn/credit-risk-from-scratch/blob/84522fb/notebooks/01_target_time.ipynb)
 {: .prompt-info }
 
 ## 오늘 한 일
