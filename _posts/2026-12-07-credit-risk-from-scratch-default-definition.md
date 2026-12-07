@@ -3,6 +3,7 @@ title: "[credit-risk] 부도율 3.14%는 세 시기를 섞은 숫자였다"
 date: 2026-12-07 15:20:00 +0900
 categories: [개발 일지, credit-risk-from-scratch]
 tags: [devlog, risk-modeling, 부도 정의, EDA]
+math: true
 ---
 
 > 개인 신용대출의 부도 확률(PD) 모형을 수식부터 직접 구현하는 **신용리스크 모델링 프로젝트**를 진행하고 있습니다. 데이터는 Kaggle의 Home Credit – Credit Risk Model Stability를 씁니다.
