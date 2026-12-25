@@ -1,5 +1,5 @@
 ---
-title: "[TIL] RAG 품질 검증"
+title: "[TIL] RAG 품질 검증 — CRAG와 Self-RAG"
 date: 2026-12-22 22:30:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, RAG, LangGraph]
