@@ -1,5 +1,5 @@
 ---
-title: "[TIL] RAG 검색기 구축 — 임베딩, 청킹, 임계값"
+title: "[TIL] RAG 검색기 구축"
 date: 2026-12-18 23:30:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, RAG, LangChain]

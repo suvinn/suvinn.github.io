@@ -1,5 +1,5 @@
 ---
-title: "[TIL] 랭체인 기초 — 부품과 체인, 실행 방식"
+title: "[TIL] LangChain 기초"
 date: 2026-12-17 23:45:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangChain]

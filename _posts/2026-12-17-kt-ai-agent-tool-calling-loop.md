@@ -1,5 +1,5 @@
 ---
-title: "[TIL] 에이전트 동작 원리 — 도구 호출 루프와 추론 패턴"
+title: "[TIL] 에이전트 동작 원리"
 date: 2026-12-17 23:30:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, Agent, LiteLLM]

@@ -1,5 +1,5 @@
 ---
-title: "[TIL] 멀티 LLM 통합과 첫 API 서비스 — LiteLLM completion, FastAPI 4단 골격, Fallback의 함정"
+title: "[TIL] LiteLLM과 FastAPI"
 date: 2026-12-15 23:55:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LiteLLM, FastAPI]

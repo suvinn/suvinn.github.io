@@ -1,5 +1,5 @@
 ---
-title: "[TIL] 인사규정 Agent 만들기 — 라우팅, 답변 검토, 피드백을 넣은 재작성 반복"
+title: "[실습] 인사규정 Agent 만들기"
 date: 2026-12-22 18:00:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangGraph]

@@ -1,5 +1,5 @@
 ---
-title: "[TIL] RAG 에이전트 서비스 — 도구화, CRAG, FastAPI"
+title: "[TIL] RAG 에이전트 서비스"
 date: 2026-12-18 23:45:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, RAG, LangChain, FastAPI]

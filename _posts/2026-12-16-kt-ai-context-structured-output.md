@@ -1,5 +1,5 @@
 ---
-title: "[TIL] 컨텍스트 엔지니어링과 구조화 출력 — 입력은 문서로, 출력은 스키마로"
+title: "[TIL] 컨텍스트 엔지니어링과 구조화 출력"
 date: 2026-12-16 23:45:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, AI-Native, Pydantic]

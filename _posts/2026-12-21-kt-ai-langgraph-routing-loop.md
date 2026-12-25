@@ -1,5 +1,5 @@
 ---
-title: "[TIL] AI Agent 기본 패턴 — 라우팅과 반복, 허용 값 확인과 반복 상한"
+title: "[TIL] AI Agent 기본 패턴"
 date: 2026-12-21 23:35:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangGraph]

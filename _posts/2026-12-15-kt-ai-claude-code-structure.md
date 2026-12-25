@@ -1,5 +1,5 @@
 ---
-title: "[TIL] Claude Code의 구조 — CLAUDE.md, 지침 4원칙, 스킬·서브에이전트·훅으로 만든 학습 도우미"
+title: "[TIL] Claude Code의 구조"
 date: 2026-12-15 23:50:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, Claude Code]

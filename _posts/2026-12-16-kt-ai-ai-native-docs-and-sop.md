@@ -1,5 +1,5 @@
 ---
-title: "[TIL] AI-Native 개발 방법론 — 문서가 산출물이 되는 개발"
+title: "[TIL] AI-Native 개발 방법론"
 date: 2026-12-16 23:30:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, AI-Native, SoP]

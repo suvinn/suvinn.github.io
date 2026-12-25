@@ -1,5 +1,5 @@
 ---
-title: "[TIL] Agent 도구 연결과 메모리 — ToolNode, tools_condition, thread_id"
+title: "[TIL] Agent 도구 연결과 메모리"
 date: 2026-12-22 21:50:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangGraph]

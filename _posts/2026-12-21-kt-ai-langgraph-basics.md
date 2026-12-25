@@ -1,5 +1,5 @@
 ---
-title: "[TIL] LangGraph 기본 구조 — 노드·엣지·State, 구축 4단계, 구조화 출력"
+title: "[TIL] LangGraph 기본 구조"
 date: 2026-12-21 20:10:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangGraph]
