@@ -3,7 +3,6 @@ title: "[o2c-process-mining] 회고 — AI보다 기록이 먼저, 정확도보�
 date: 2026-12-10 22:00:00 +0900
 categories: [개발 일지, o2c-process-mining]
 tags: [회고, o2c-process-mining]
-pin: true
 ---
 
 > 이틀 동안 가상의 장비 제조사 수주~수금 데이터(주문 1,109건)로 프로세스 마이닝을 하고, 병목을 찾아 AI 개선안의 효과까지 계산했습니다.
