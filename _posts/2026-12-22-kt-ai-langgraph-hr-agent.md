@@ -1,5 +1,5 @@
 ---
-title: "[실습] 인사규정 Agent 만들기"
+title: "[실습] 인사 Agent v0.5 — 문의 라우팅"
 date: 2026-12-22 18:00:00 +0900
 categories: [부트캠프, KT AI Academy]
 tags: [KT AI, LangGraph]
